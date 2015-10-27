@@ -10,4 +10,4 @@ The current things IsValid can validate against are:
 * [Uppercase](Uppercase)
 * [Mobile Phone numbers](Mobile-Phone-Numbers)
 * [Numeric](Numerics)
-* [Isbn](Isbn-Numbers)
+* [ISBN](ISBN)
