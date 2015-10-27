@@ -3,7 +3,7 @@
 The current things IsValid can validate against is:
 
 * [Credit card numbers](Credit-Card-Numbers)
-* [Email addresses](Email-Addressed)
+* [Email addresses](Email-Addresses)
 * [IP Addresses](IP-Addresses)
 * [Lowercase](Lowercase)
 * [Uppercase](Uppercase)
