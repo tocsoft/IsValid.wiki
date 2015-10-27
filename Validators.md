@@ -1,6 +1,4 @@
-#Validators
-
-The current things IsValid can validate against is:
+The current things IsValid can validate against are:
 
 * [Credit card numbers](Credit-Card-Numbers)
 * [Email addresses](Email-Addresses)
