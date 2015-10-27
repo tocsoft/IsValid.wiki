@@ -2,10 +2,10 @@
 
 The current things IsValid can validate against is:
 
-* [Credit card numbers](CreditCard)
-* [Email addresses](EmailAddress)
-* [IP Addresses](IPAddress)
+* [Credit card numbers](Credit-Card-Numbers)
+* [Email addresses](Email-Addressed)
+* [IP Addresses](IP-Addresses)
 * [Lowercase](Lowercase)
 * [Uppercase](Uppercase)
-* [Mobile Phone numbers](MobilePhone)
-* [Numeric](Numeric)
+* [Mobile Phone numbers](Mobile-Phone-Numbers)
+* [Numeric](Numerics)
