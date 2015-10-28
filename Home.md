@@ -10,12 +10,14 @@ var val = "".IsValid("en-GB");
 ```
 
 The current things IsValid can validate against are:
-
-* [Credit card numbers](Credit-Card-Numbers)
-* [Email addresses](Email-Addresses)
-* [IP Addresses](IP-Addresses)
-* [Lowercase](Lowercase)
-* [Uppercase](Uppercase)
-* [Mobile Phone numbers](Mobile-Phone-Numbers)
-* [Numeric](Numerics)
-* [ISBN](ISBN)
+* string 
+** [Credit card numbers](Credit-Card-Numbers)
+** [Email addresses](Email-Addresses)
+** [IP Addresses](IP-Addresses)
+** [Lowercase](Lowercase)
+** [Uppercase](Uppercase)
+** [Mobile Phone numbers](Mobile-Phone-Numbers)
+** [Numeric](Numerics)
+** [ISBN](ISBN)
+* objects
+** [Model](Data-Annotations)
