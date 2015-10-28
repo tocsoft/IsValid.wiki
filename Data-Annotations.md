@@ -1,4 +1,4 @@
-This api performs DataAnnoations based validation of any object.
+This api performs DataAnnotations based validation of any object.
 
 ```c#
 
