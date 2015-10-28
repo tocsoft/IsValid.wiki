@@ -1,6 +1,6 @@
 Will validate based on a supported locale.
 ```c#
-bool isValid = "07700956823".IsValid().MobilePhone("en-GB"); 
+bool isValid = "07700956823".IsValid("en-GB").MobilePhone(); 
 bool isValid = "07700956823".IsValid().MobilePhone();  // defaults to CurrentUICulture 
 ```
 
