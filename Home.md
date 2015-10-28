@@ -1,6 +1,14 @@
 To activate all you have to do is add `` Using IsValid; ``
 to your using statements at the top of each page then call one of the below tests
 
+For locale specific validations locales can be passed into the the cal lto ```IsValid```
+
+```c#
+
+var val = "".IsValid("en-GB");
+
+```
+
 The current things IsValid can validate against are:
 
 * [Credit card numbers](Credit-Card-Numbers)
