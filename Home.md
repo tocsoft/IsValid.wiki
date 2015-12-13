@@ -19,7 +19,7 @@ The current things IsValid can validate against are:
  - [Mobile Phone numbers](Mobile-Phone-Numbers)
  - [Numeric](Numerics)
  - [ISBN](ISBN)
- - [IBAN - International Bank Account Number](IBAN)
+ - [IBAN - International Bank Account Number - ISO 13616:2007](IBAN)
  - [Business Identifier Code - BIC/Swift code - ISO 9362](Business-Identifier-Code)
 - objects
  - [Model](Data-Annotations)
