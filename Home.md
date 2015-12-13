@@ -20,5 +20,6 @@ The current things IsValid can validate against are:
  - [Numeric](Numerics)
  - [ISBN](ISBN)
  - [IBAN - International Bank Account Number](IBAN)
+ - [Business Identifier Code - BIC/Swift code](Business-Identifier-Code)
 - objects
  - [Model](Data-Annotations)
