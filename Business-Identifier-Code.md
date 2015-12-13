@@ -1,4 +1,4 @@
-You can validate BIC/Swift codes.
+You can validate BIC/Swift codes. ISO 9362
 ```c#
 bool isValidBIC = "AAAAGBA5".IsValid().BusinessIdentifierCode(); 
 ```
